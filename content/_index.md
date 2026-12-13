@@ -41,21 +41,22 @@ sections:
       # One entry per talk: title, speaker and date, abstract, and an optional paper link.
       # After the talk, move its entry to content/past-talks.md.
       text: |-
-        ### AI Across the Operational Decision Pipeline
-        **Jackie Baek**, NYU Stern School of Business · December 10, 2026, 11:00 a.m.–12:00 p.m. ET
-
-        **Abstract:** Turning an operational problem into a decision involves several steps: understanding the problem, processing data, formulating a model, developing a solution, and reviewing and deploying the result. AI can potentially contribute throughout this process, but its role and value depend on where and how it is used. I will begin with a perspective on different approaches to incorporating AI into operational decision-making.
-
-        The main focus of the talk is whether LLMs can design effective algorithms for well-specified OR problems. Across inventory control, queueing networks, and assortment optimization, we give an LLM a single untuned prompt describing the mathematical problem and access to a Python sandbox. The strongest model produces algorithms competitive with the best benchmark methods on nearly all evaluated instances. The generated algorithms often take the form of variants of established OR methods and heuristics. I will discuss what these results suggest about the role of LLMs in algorithm design and research.
-
-        **Bio:** Jackie Baek is an assistant professor of operations management at NYU Stern School of Business. Her research focuses on decision-making in human-AI systems, examining how algorithmic decisions affect people and how people and AI can collaborate to make better decisions.
-
-        ---
-
-        ### TBD
+        ### The Sign Estimator: Preference Modeling for AI Alignment under Heterogeneity
         **Ali Aouad**, MIT Sloan School of Management · December 17, 2026, 11:00 a.m.–12:00 p.m. ET
 
-        **Abstract:** TBD
+        **Abstract:** Traditional LLM alignment methods are vulnerable to heterogeneity in human preferences. Fitting a naïve probabilistic model to pairwise comparison data (say over prompt-completion pairs) yields an inconsistent estimate of the population-average utility—a canonical measure of social welfare.
+
+        We propose a new method, dubbed the sign estimator, that provides a simple, provably consistent, and efficient estimator by replacing cross-entropy with binary classification loss in the aggregation step. This simple modification recovers consistent ordinal alignment under mild assumptions and achieves the first polynomial finite-sample error bounds in this setting.
+
+        In realistic simulations of LLM alignment using digital twins, the sign estimator substantially reduces preference distortion over a panel of simulated personas, cutting (angular) estimation error by nearly 35% and decreasing disagreement with true population preferences from 12% to 8% compared to standard RLHF. Our method also compares favorably to panel data heuristics that explicitly model user heterogeneity and require tracking individual-level preference data—all while maintaining the implementation simplicity of existing LLM alignment pipelines.
+
+        Time permitting, I will also present our results on a scaling law for post-training from preference data.
+
+        Joint work with Aymane El Gadarri (MIT ORC) and Vivek Farias (MIT Sloan).
+
+        **Papers:** [The Sign Estimator: LLM Alignment in the Face of Choice Heterogeneity](https://arxiv.org/abs/2510.23965) · [Revisiting Scaling Laws for Reward Optimization](https://arxiv.org/abs/2609.38526)
+
+        **Bio:** Ali Aouad is the Gordon Y Billard Associate Professor in Management at the MIT Sloan School of Management and an Associate Professor of Operations Management. His research broadly studies algorithms and decision processes under uncertainty. It covers areas such as the operations and economics of supply chains and marketplaces, the management of food security and agricultural operations, and the alignment of AI systems. His work earned awards that include the 2024 POMS Analytics Research Challenge Prize, the 2022 INFORMS Second Prize of the Junior Faculty Interest Group, and a selection for funding in the European Research Council’s 2022 HORIZON Starting Grant. Before MIT, he was an Associate Professor at London Business School (UK) and held visiting positions at Stanford GSB and UC Berkeley’s Simon Institute for the Theory of Computing. Between 2017 and 2019, he was an applied scientist at Uber Technologies, where he contributed to new matching and pricing technology and product innovations. Ali earned his PhD in Operations Research from MIT ORC in 2017.
 
         ---
 
