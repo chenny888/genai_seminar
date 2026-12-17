@@ -8,16 +8,19 @@ sections:
     id: past
     content:
       title: Past talks
-      # One entry per talk, newest first: title, speaker and date, abstract, and an optional paper link.
+      # One entry per talk, newest first: title, speaker and date, recording link, and any paper links.
       text: |-
+        ### The Sign Estimator: Preference Modeling for AI Alignment under Heterogeneity
+        **Ali Aouad**, MIT Sloan School of Management · December 17, 2026
+
+        **Recording:** [Zoom recording](https://utoronto.zoom.us/rec/share/clQN2EEtdbKW-U9oboRsFBBJVVWQe64NrfEMHC28NSMLukkN7gWuRauuqdS45iCo.vuiUGlmyUNs63WiE) (passcode: `=&BgfW9z1=`)
+
+        **Papers:** [The Sign Estimator: LLM Alignment in the Face of Choice Heterogeneity](https://arxiv.org/abs/2510.23965) · [Revisiting Scaling Laws for Reward Optimization](https://arxiv.org/abs/2609.38526)
+
+        ---
+
         ### AI Across the Operational Decision Pipeline
-        **Jackie Baek**, NYU Stern School of Business · December 10, 2026, 11:00 a.m.–12:00 p.m. ET
-
-        **Abstract:** Turning an operational problem into a decision involves several steps: understanding the problem, processing data, formulating a model, developing a solution, and reviewing and deploying the result. AI can potentially contribute throughout this process, but its role and value depend on where and how it is used. I will begin with a perspective on different approaches to incorporating AI into operational decision-making.
-
-        The main focus of the talk is whether LLMs can design effective algorithms for well-specified OR problems. Across inventory control, queueing networks, and assortment optimization, we give an LLM a single untuned prompt describing the mathematical problem and access to a Python sandbox. The strongest model produces algorithms competitive with the best benchmark methods on nearly all evaluated instances. The generated algorithms often take the form of variants of established OR methods and heuristics. I will discuss what these results suggest about the role of LLMs in algorithm design and research.
-
-        **Bio:** Jackie Baek is an assistant professor of operations management at NYU Stern School of Business. Her research focuses on decision-making in human-AI systems, examining how algorithmic decisions affect people and how people and AI can collaborate to make better decisions.
+        **Jackie Baek**, NYU Stern School of Business · December 10, 2026
     design:
       columns: '1'
 ---

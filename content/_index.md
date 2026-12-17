@@ -41,27 +41,15 @@ sections:
       # One entry per talk: title, speaker and date, abstract, and an optional paper link.
       # After the talk, move its entry to content/past-talks.md.
       text: |-
-        ### The Sign Estimator: Preference Modeling for AI Alignment under Heterogeneity
-        **Ali Aouad**, MIT Sloan School of Management · December 17, 2026, 11:00 a.m.–12:00 p.m. ET
+        ### TBD
+        **Stefanus Jasin**, University of Michigan · January 7, 2027, 11:00 a.m.–12:00 p.m. ET
 
-        **Abstract:** Traditional LLM alignment methods are vulnerable to heterogeneity in human preferences. Fitting a naïve probabilistic model to pairwise comparison data (say over prompt-completion pairs) yields an inconsistent estimate of the population-average utility—a canonical measure of social welfare.
-
-        We propose a new method, dubbed the sign estimator, that provides a simple, provably consistent, and efficient estimator by replacing cross-entropy with binary classification loss in the aggregation step. This simple modification recovers consistent ordinal alignment under mild assumptions and achieves the first polynomial finite-sample error bounds in this setting.
-
-        In realistic simulations of LLM alignment using digital twins, the sign estimator substantially reduces preference distortion over a panel of simulated personas, cutting (angular) estimation error by nearly 35% and decreasing disagreement with true population preferences from 12% to 8% compared to standard RLHF. Our method also compares favorably to panel data heuristics that explicitly model user heterogeneity and require tracking individual-level preference data—all while maintaining the implementation simplicity of existing LLM alignment pipelines.
-
-        Time permitting, I will also present our results on a scaling law for post-training from preference data.
-
-        Joint work with Aymane El Gadarri (MIT ORC) and Vivek Farias (MIT Sloan).
-
-        **Papers:** [The Sign Estimator: LLM Alignment in the Face of Choice Heterogeneity](https://arxiv.org/abs/2510.23965) · [Revisiting Scaling Laws for Reward Optimization](https://arxiv.org/abs/2609.38526)
-
-        **Bio:** Ali Aouad is the Gordon Y Billard Associate Professor in Management at the MIT Sloan School of Management and an Associate Professor of Operations Management. His research broadly studies algorithms and decision processes under uncertainty. It covers areas such as the operations and economics of supply chains and marketplaces, the management of food security and agricultural operations, and the alignment of AI systems. His work earned awards that include the 2024 POMS Analytics Research Challenge Prize, the 2022 INFORMS Second Prize of the Junior Faculty Interest Group, and a selection for funding in the European Research Council’s 2022 HORIZON Starting Grant. Before MIT, he was an Associate Professor at London Business School (UK) and held visiting positions at Stanford GSB and UC Berkeley’s Simon Institute for the Theory of Computing. Between 2017 and 2019, he was an applied scientist at Uber Technologies, where he contributed to new matching and pricing technology and product innovations. Ali earned his PhD in Operations Research from MIT ORC in 2017.
+        **Abstract:** TBD
 
         ---
 
         ### TBD
-        **Stefanus Jasin**, University of Michigan · January 7, 2027, 11:00 a.m.–12:00 p.m. ET
+        **Linwei Xin**, Cornell University · January 28, 2027, 11:00 a.m.–12:00 p.m. ET
 
         **Abstract:** TBD
 

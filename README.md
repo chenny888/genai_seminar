@@ -38,7 +38,7 @@ Abstract.
 [Paper](https://…)
 ```
 
-After a talk, move its entry from `content/_index.md` to `content/past-talks.md`.
+After a talk, move its entry from `content/_index.md` to `content/past-talks.md`, keeping only the title, speaker and date, the recording link and any paper links.
 
 ## Publish
 
